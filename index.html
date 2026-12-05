@@ -98,6 +98,7 @@ body, html {
   background: transparent; border: none; color: #888;
   padding: 8px 14px; border-radius: 30px; cursor: pointer;
   font-family: inherit; font-weight: 700; font-size: 0.75rem; transition: 0.3s;
+  white-space: nowrap;
 }
 .nav-dot:hover { color: var(--title); background: rgba(255,255,255,0.08); }
 .nav-dot.active { color: #03050c; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
@@ -135,10 +136,11 @@ body, html {
 
 <div class="cyber-nav">
   <button class="nav-dot active" data-index="0">ПРОФИЛЬ</button>
-  <button class="nav-dot" data-index="1">ПРОЕКТЫ</button>
-  <button class="nav-dot" data-index="2">ЛОКАЛИЗАЦИИ</button>
-  <button class="nav-dot" data-index="3">РЕСУРСЫ</button>
-  <button class="nav-dot" data-index="4">СЕРТИФИКАТ</button>
+  <button class="nav-dot" data-index="1">ИГРЫ</button>
+  <button class="nav-dot" data-index="2">ПРОГРАММЫ</button>
+  <button class="nav-dot" data-index="3">ЛОКАЛИЗАЦИИ</button>
+  <button class="nav-dot" data-index="4">РЕСУРСЫ</button>
+  <button class="nav-dot" data-index="5">СЕРТИФИКАТ</button>
 </div>
 
 <main class="main-container" id="scroll-box">
@@ -153,7 +155,7 @@ body, html {
   </header>
 
   <section class="panel">
-    <h2 class="section-title">GitHub проекты</h2>
+    <h2 class="section-title">Игры</h2>
     <nav class="card-grid">
       <a href="https://vzvxv.github.io/ZVX-and-AI-PING-PONG" class="card" target="_blank">
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img3.png" alt="AI PING PONG" class="card-image">
@@ -163,6 +165,28 @@ body, html {
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img28.png" alt="Graffiti Defied" class="card-image">
         <div class="card-content"><b>Graffiti Defied</b><span>мото-триал</span></div>
       </a>
+      <a href="https://vzvxv.github.io/BC-Engine/" class="card" target="_blank">
+        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img27.jpg" alt="BC Engine" class="card-image">
+        <div class="card-content"><b>BC Engine</b><span>Запускатор игр BOBBY CARROT</span></div>
+      </a>
+      <a href="https://vzvxv.github.io/CountryBalls-Guesser/" class="card" target="_blank">
+        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img29.png" alt="CountryBalls Guesser" class="card-image">
+        <div class="card-content"><b>CountryBalls Guesser</b><span>Угадай CountryBall</span></div>
+      </a>
+      <a href="https://vzvxv.github.io/WIREFRAME-SKIES-GAME/" class="card" target="_blank">
+        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img26.png" alt="WIREFRAME SKIES" class="card-image">
+        <div class="card-content"><b>WIREFRAME SKIES</b><span>Сбей их всех</span></div>
+      </a>
+      <a href="https://vzvxv.itch.io/whitepixel" class="card" target="_blank">
+        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img10.jpg" alt="Itch.io" class="card-image">
+        <div class="card-content"><b>WhitePixel on Itch.io</b><span>Игра для Anbernic 28xx/35xx/40xx</span></div>
+      </a>
+    </nav>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">Программы и расширения</h2>
+    <nav class="card-grid">
       <a href="https://vzvxv.github.io/Steam-Finance-Pro/" class="card" target="_blank">
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img7.png" alt="Steam Finance Pro" class="card-image">
         <div class="card-content"><b>Steam Finance Pro</b><span>Дашборд истории покупок Steam</span></div>
@@ -175,33 +199,17 @@ body, html {
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img9.png" alt="TV Show Tracker" class="card-image">
         <div class="card-content"><b>TV Show Tracker</b><span>Отслеживание просмотренных сезонов</span></div>
       </a>
-      <a href="https://vzvxv.github.io/R.E.P.O.Bestiary/" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img2.png" alt="R.E.P.O.Bestiary" class="card-image">
-        <div class="card-content"><b>R.E.P.O.Bestiary</b><span>R.E.P.O. Бестиарий</span></div>
-      </a>
       <a href="https://vzvxv.github.io/Steam-Roulette/" class="card" target="_blank">
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img18.png" alt="Steam Roulette" class="card-image">
         <div class="card-content"><b>Steam Roulette</b><span>Когда не знаешь во что сыграть</span></div>
-      </a>
-      <a href="https://github.com/vZVXv/ZVX-DSD" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img19.png" alt="ZVX-DSD" class="card-image">
-        <div class="card-content"><b>ZVX-DSD</b><span>Виджет затемнения сайтов</span></div>
-      </a>
-      <a href="https://github.com/vZVXv/BC-Engine" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img27.jpg" alt="BC Engine" class="card-image">
-        <div class="card-content"><b>BC Engine</b><span>Запускатор игр BOBBY CARROT</span></div>
       </a>
       <a href="https://github.com/vZVXv/ZVX-VolumeControl" class="card" target="_blank">
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img24.jpg" alt="ZVX Volume Control" class="card-image">
         <div class="card-content"><b>ZVX Volume Control</b><span>Регулятор Громкости Виндовс</span></div>
       </a>
-      <a href="https://vzvxv.github.io/CountryBalls-Guesser/" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img25.png" alt="CountryBalls Guesser" class="card-image">
-        <div class="card-content"><b>CountryBalls Guesser</b><span>Угадай CountryBall</span></div>
-      </a>
-      <a href="https://vzvxv.github.io/WIREFRAME-SKIES-GAME/" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img26.png" alt="WIREFRAME SKIES" class="card-image">
-        <div class="card-content"><b>WIREFRAME SKIES</b><span>Сбей их всех</span></div>
+      <a href="https://github.com/vZVXv/ZVX-DSD" class="card" target="_blank">
+        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img19.png" alt="ZVX-DSD" class="card-image">
+        <div class="card-content"><b>ZVX-DSD</b><span>Виджет затемнения сайтов</span></div>
       </a>
     </nav>
   </section>
@@ -239,10 +247,6 @@ body, html {
   <section class="panel">
     <h2 class="section-title">Связи & Ресурсы</h2>
     <nav class="card-grid">
-      <a href="https://vzvxv.itch.io/whitepixel" class="card" target="_blank">
-        <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img10.jpg" alt="Itch.io" class="card-image">
-        <div class="card-content"><b>WhitePixel on Itch.io</b><span>Игра для Anbernic 28xx/35xx/40xx</span></div>
-      </a>
       <a href="https://shikimori.io/ZVX" class="card" target="_blank">
         <img src="https://raw.githubusercontent.com/vZVXv/ZVX/refs/heads/main/Images/img6.jpg" alt="Shikimori" class="card-image">
         <div class="card-content"><b>Shikimori</b><span>Мой аниме-список</span></div>
